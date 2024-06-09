@@ -1,3 +1,3 @@
-Gorilla Tag Experience is an experience on Roblox that was made in February 19th, 2022.
+![Gorilla Tag Experience](https://cdn.discordapp.com/attachments/1099690183504437328/1249451106074099724/Gorilla_Tag_Experience_Icon_With_Logo.png?ex=66675985&is=66660805&hm=45708689c7aae72ef50134162460dd9e9308f35c9cbc2800821025ddc093df1f&)Gorilla Tag Experience is an experience on Roblox that was made in February 19th, 2022.
 
 In this game, you play as a gorilla, also known as "monke" with various gamemodes like Infection, Freeze Tag, and Hunt. Explore 8+ diverse maps such as forest, caves, mountains, and more! Enjoy unique mechanics and movements including climbing, ziplining, swinging, and more! 🏆
